@@ -1,0 +1,61 @@
+ul {
+    font-size: small;
+    list-style: none;
+}
+.list-item {
+    border: 1xp solid rgb(0, 0, 0);
+    border-radius: 50%;
+}
+li {
+    padding: 15px;
+}
+.list-item:first-child {
+    background-color: rgb(238, 238, 238);
+}
+.list-item:last-child {
+    background-color: rgb(49, 49, 49);
+}
+.list-item:nth-child(7n) {
+    background-color: rgb(255, 242, 122);
+}
+.list-item:nth-child(6n) {
+    background-color: rgb(255, 104, 179);
+}
+.list-item:nth-child(5n) {
+    background-color: rgb(255, 112, 69);
+}
+.list-item:nth-child(4) {
+    background-color: rgb(102, 172, 100);
+}
+.list-item:nth-child(3) {
+    background-color: rgb(138, 165, 190);
+}
+.list-item:nth-child(2) {
+    background-color: rgb(172, 172, 172);
+}
+.martes:first-child {
+    background-color: rgb(238, 238, 238);
+}
+.g-h:last-child {
+     background-color: rgb(255, 242, 122);
+}
+.e-f:nth-child(6n) {
+    background-color: rgb(38, 45, 83);
+}
+.lengua:nth-child(5n) {
+    background-color: rgb(138, 165, 190);
+}
+.ingles:nth-child(4n) {
+    background-color:rgb(252, 200, 103)
+}
+.musica:nth-child(2) {
+    background-color: rgb(49, 49, 49)
+}
+.mates:nth-child(3) {
+    background-color: rgb(255, 112, 69);
+}
+.list-one:hover {
+    color: rgb(31, 31, 156);
+    font-size: 20px;
+}
+
